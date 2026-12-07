@@ -1,0 +1,6 @@
+{
+  "name": "Counter Pamsimas",
+  "description": "Aplikasi pengelolaan air bersih desa: input meter, hitung tagihan progresif, cetak kwitansi A5/58mm, rekap retribusi, dan laporan keuangan.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
